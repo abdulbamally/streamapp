@@ -39,6 +39,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "951628cd-cea9-46af-b9d3-06dcf7ebb783"
+      }
+    },
+    "owner": "rasco"
   }
 }
